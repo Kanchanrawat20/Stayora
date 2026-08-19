@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Stayora — Discover and reserve hand-verified unique stays. Mountain cabins, cliffside villas, luxury treehouses, beach pavilions, and high-desert glamping stays.">
+  <meta name="keywords"
+    content="unique stays, luxury cabins, villa rentals, treehouse stays, glamping, travel marketplace">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Stayora — Stay somewhere worth remembering">
+  <meta property="og:description" content="Curated unique architecture and nature-immersed stays across the globe.">
+  <meta property="og:type" content="website">
+
+  <title>Stayora — Stay Somewhere Worth Remembering</title>
+
+  <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- =========================================================================
+       Navigation Header
+       ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+
+      <!-- Brand Logo -->
+      <a href="#" class="brand-logo" aria-label="Stayora Homepage">
+        <svg class="logo-svg" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 3L3 14H7V27H25V14H29L16 3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+          <path
+            d="M16 11C13.7909 11 12 12.7909 12 15C12 18.5 16 22 16 22C16 22 20 18.5 20 15C20 12.7909 18.2091 11 16 11Z"
+            stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="16" cy="15" r="1.5" fill="currentColor" />
+        </svg>
+        <span class="brand-name">Stayora</span>
+      </a>
+
+      <!-- Category Icon Navigation Bar (Goibibo Style) -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links nav-category-tabs">
+          <li><a href="#featured-stays" class="nav-link active category-nav-link" data-category="all"><svg
+                class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg> Stays</a></li>
+          <li><a href="#featured-stays" class="nav-link category-nav-link" data-category="cabins"><svg class="nav-icon"
+                width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
+              </svg> Cabins</a></li>
+          <li><a href="#featured-stays" class="nav-link category-nav-link" data-category="villas"><svg class="nav-icon"
+                width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                <path d="M6 12H4a2 2 0 0 0-2 2v8Z" />
+                <path d="M18 9h2a2 2 0 0 1 2 2v11Z" />
+                <path d="M10 6h4" />
+                <path d="M10 10h4" />
+                <path d="M10 14h4" />
+                <path d="M10 18h4" />
+              </svg> Villas</a></li>
+          <li><a href="#featured-stays" class="nav-link category-nav-link" data-category="treehouses"><svg
+                class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z" />
+                <path d="M7 16v6" />
+                <path d="M13 19v3" />
+                <path d="M12 19h8.3a3 3 0 0 0 .7-5.9V13a3 3 0 0 0-6 0v.2A3 3 0 0 0 12 19Z" />
+              </svg> Treehouses</a></li>
+          <li><a href="#featured-stays" class="nav-link category-nav-link" data-category="beach"><svg class="nav-icon"
+                width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+              </svg> Beach</a></li>
+          <li><a href="#featured-stays" class="nav-link category-nav-link" data-category="glamping"><svg
+                class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3.5 21 12 3l8.5 18Z" />
+                <path d="M12 3v18" />
+                <path d="M7 21h10" />
+              </svg> Glamping</a></li>
+          <li><a href="#featured-stays" class="nav-link category-nav-link" data-category="resorts"><svg class="nav-icon"
+                width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h11Z" />
+                <path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-11Z" />
+                <path d="M5.89 12.5a6 6 0 0 1 3.11-4.5" />
+                <path d="M11 12v9" />
+                <path d="M11 15.5c-2 1-3.5 3-4 5.5" />
+                <path d="M11 17.5c2 1 3.5 3 4 5.5" />
+              </svg> Resorts</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Wishlist Saved Counter -->
+        <button class="wishlist-nav-btn" id="nav-wishlist-btn" title="View Saved Stays">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="wishlist-badge" id="wishlist-count">0</span>
+        </button>
+
+        <!-- Auth Action Buttons (Log In & Sign Up) -->
+        <div class="auth-buttons" id="auth-nav-container">
+          <button class="btn btn-secondary btn-sm" id="nav-login-btn">Log In</button>
+          <button class="btn btn-primary btn-sm" id="nav-signup-btn">Sign Up</button>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Mobile Navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <span class="brand-name">Stayora</span>
+      <button class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#hero" class="drawer-link">Home</a></li>
+      <li><a href="#categories" class="drawer-link">Categories</a></li>
+      <li><a href="#featured-stays" class="drawer-link">Featured Stays</a></li>
+      <li><a href="#curation-standard" class="drawer-link">Our Guarantee</a></li>
+    </ul>
+    <div class="drawer-auth">
+      <button class="btn btn-secondary btn-sm" id="drawer-login-btn" style="width: 100%; margin-bottom: 8px;">Log
+        In</button>
+      <button class="btn btn-primary btn-sm" id="drawer-signup-btn" style="width: 100%;">Sign Up</button>
+    </div>
+    <div class="drawer-footer">
+      <p class="drawer-tagline">Stay somewhere worth remembering.</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- =========================================================================
+         Hero Banner Section (Vibrant Orange Hero with Floating Search Card)
+         ========================================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="hero-vibrant-banner">
+        <div class="container hero-banner-header">
+          <h1 class="hero-banner-title">Stay Somewhere Worth Remembering</h1>
+          <div class="hero-partner-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span>Curated stays, thoughtfully selected</span>
+          </div>
+        </div>
+
+        <!-- Floating Travel Search Box Card -->
+        <div class="container">
+          <div class="travel-search-card">
+
+            <!-- Top Mode Selection Radio Row -->
+            <div class="search-mode-row">
+              <label class="mode-option active">
+                <input type="radio" name="search-mode" checked>
+                <span class="radio-circle"></span>
+                <span>Explore Stays</span>
+              </label>
+              <label class="mode-option">
+                <input type="radio" name="search-mode">
+                <span class="radio-circle"></span>
+                <span>Save Favorites</span>
+              </label>
+              <label class="mode-option">
+                <input type="radio" name="search-mode">
+                <span class="radio-circle"></span>
+                <span>Find Your Stay</span>
+              </label>
+            </div>
+
+            <!-- Main Input Fields Grid -->
+            <div class="search-inputs-grid">
+
+              <!-- Location Field -->
+              <div class="input-box-field">
+                <label for="location-select" class="box-field-label">Location / Destination</label>
+                <select id="location-select" class="box-field-input">
+                  <option value="all">Destination (25+ Indian Locations)</option>
+                  <optgroup label="🇮🇳 India (Unique Destinations)">
+                    <option value="Manali">Manali, Himachal Pradesh</option>
+                    <option value="Munnar">Munnar, Kerala</option>
+                    <option value="Udaipur">Udaipur, Rajasthan</option>
+                    <option value="Coorg">Coorg, Karnataka</option>
+                    <option value="Goa">South Goa, Goa</option>
+                    <option value="Rishikesh">Rishikesh, Uttarakhand</option>
+                    <option value="Jaisalmer">Jaisalmer, Rajasthan</option>
+                    <option value="Wayanad">Wayanad, Kerala</option>
+                    <option value="Lonavala">Lonavala, Maharashtra</option>
+                    <option value="Shimla">Shimla, Himachal Pradesh</option>
+                    <option value="Alleppey">Alleppey, Kerala</option>
+                    <option value="Gokarna">Gokarna, Karnataka</option>
+                    <option value="Ooty">Ooty, Tamil Nadu</option>
+                    <option value="Ladakh">Leh Ladakh</option>
+                    <option value="Chikmagalur">Chikmagalur, Karnataka</option>
+                    <option value="Darjeeling">Darjeeling, West Bengal</option>
+                    <option value="Mussoorie">Mussoorie, Uttarakhand</option>
+                    <option value="Pondicherry">Pondicherry, Tamil Nadu</option>
+                    <option value="Kaziranga">Kaziranga, Assam</option>
+                    <option value="Pushkar">Pushkar, Rajasthan</option>
+                    <option value="Alibaug">Alibaug, Maharashtra</option>
+                    <option value="Kodaikanal">Kodaikanal, Tamil Nadu</option>
+                    <option value="Gulmarg">Gulmarg, Jammu & Kashmir</option>
+                    <option value="Mount Abu">Mount Abu, Rajasthan</option>
+                    <option value="Varkala">Varkala, Kerala</option>
+                  </optgroup>
+                  <optgroup label="🌴 Luxury Resorts & Wellness Sanctuaries">
+                    <option value="Kumarakom">Kumarakom, Kerala (Backwater Palace Resort)</option>
+                    <option value="Coorg">Coorg, Karnataka (Wilderness Spa Resort)</option>
+                    <option value="Rishikesh">Rishikesh, Uttarakhand (Ganga Wellness Resort)</option>
+                    <option value="Shimla">Shimla, Himachal Pradesh (Alpine Forest Resort)</option>
+                    <option value="Goa">South Goa, Goa (Zuri White Sands Beach Resort)</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <!-- Dates Field -->
+              <div class="input-box-field clickable-field" id="date-field-trigger">
+                <label class="box-field-label">Departure / Stay Dates</label>
+                <div class="box-field-val" id="selected-dates-text">4 Nights (Sep 10 – Sep 14)</div>
+              </div>
+
+              <!-- Guests Field -->
+              <div class="input-box-field">
+                <label for="guests-select" class="box-field-label">Guests Capacity</label>
+                <select id="guests-select" class="box-field-input">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="4">4+ Guests</option>
+                  <option value="6">6+ Guests (Family Villa)</option>
+                </select>
+              </div>
+
+              <!-- Quick Tag Pills -->
+              <div class="quick-filter-pills">
+                <span class="filter-pill active">
+                  <svg class="pill-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.78 4.78 4 4 0 0 1-6.74 0 4 4 0 0 1-4.78-4.78 4 4 0 0 1 0-6.74Z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                  </svg>
+                  Verified Stay
+                </span>
+                <span class="filter-pill">
+                  <svg class="pill-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                  </svg>
+                  Easy Booking
+                </span>
+                <span class="filter-pill">
+                  <svg class="pill-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/>
+                    <path d="M5 3v4"/>
+                    <path d="M19 17v4"/>
+                    <path d="M3 5h4"/>
+                    <path d="M17 19h4"/>
+                  </svg>
+                  Unique Experience
+                </span>
+              </div>
+
+            </div>
+
+            <!-- Overlapping Centered Large Search Button (Goibibo Style) -->
+            <button class="search-btn-overlapping" id="search-btn">
+              SEARCH STAYS
+            </button>
+
+            <!-- Interactive Date Picker Popover Modal -->
+            <div class="date-popover" id="date-popover">
+              <div class="popover-header">
+                <h4>Choose Stay Duration</h4>
+                <button class="popover-close" id="popover-close">&times;</button>
+              </div>
+              <div class="popover-body">
+                <div class="date-inputs-row">
+                  <div class="date-input-group">
+                    <label for="check-in-date">Check-in</label>
+                    <input type="date" id="check-in-date" value="2026-09-10">
+                  </div>
+                  <div class="date-input-group">
+                    <label for="check-out-date">Check-out</label>
+                    <input type="date" id="check-out-date" value="2026-09-14">
+                  </div>
+                </div>
+                <p class="nights-count-text" id="popover-nights-count">Selected: 4 Nights</p>
+              </div>
+              <div class="popover-footer">
+                <button class="btn btn-secondary btn-sm" id="popover-apply-btn">Apply Dates</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Wavy Background Bottom Edge -->
+        <div class="banner-wave-bottom">
+          <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 40C360 80 720 0 1080 40C1260 60 1380 50 1440 40V80H0V40Z" fill="#FAFAF8" />
+          </svg>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================================================
+         Premium Horizontal Split Banner Auto-Sliding Carousel (Disney/Travel Style)
+         ========================================================================= -->
+    <section class="carousel-section" id="hero-carousel">
+      <div class="container">
+
+        <!-- Section Heading -->
+        <div class="section-header center" style="margin-bottom: 28px;">
+          <span class="sub-heading">Unmatched Travel Experience</span>
+          <h2 class="section-title">Why Stayora?</h2>
+        </div>
+
+        <div class="carousel-wrapper" id="carousel-wrapper">
+
+          <!-- Prev / Next Arrow Controls -->
+          <button class="carousel-arrow carousel-prev" id="carousel-prev" aria-label="Previous Slide">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <button class="carousel-arrow carousel-next" id="carousel-next" aria-label="Next Slide">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Carousel Track Container -->
+          <div class="carousel-track-container" id="carousel-track-container">
+            <div class="carousel-track" id="carousel-track">
+
+              <!-- Slide 1: Curated Stays -->
+              <div class="carousel-card horizontal-banner-card">
+                <div class="banner-card-left">
+                  <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80"
+                    alt="Curated Stays" class="banner-card-img" loading="lazy">
+                  <div class="carousel-card-icon-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                      <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                  </div>
+                </div>
+                <div class="banner-card-right">
+                  <span class="carousel-card-tag">Handpicked Architecture</span>
+                  <h2 class="banner-card-title">1. Curated Stays</h2>
+                  <p class="banner-card-desc">Discover cabins, villas and retreats selected for their character.</p>
+                  <div class="banner-accent-line"></div>
+                </div>
+              </div>
+
+              <!-- Slide 2: Easy Planning -->
+              <div class="carousel-card horizontal-banner-card">
+                <div class="banner-card-left">
+                  <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
+                    alt="Easy Planning" class="banner-card-img" loading="lazy">
+                  <div class="carousel-card-icon-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                      <line x1="16" y1="2" x2="16" y2="6"></line>
+                      <line x1="8" y1="2" x2="8" y2="6"></line>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="banner-card-right">
+                  <span class="carousel-card-tag">Seamless Booking</span>
+                  <h2 class="banner-card-title">2. Easy Planning</h2>
+                  <p class="banner-card-desc">Find your destination, dates and ideal stay in one simple search.</p>
+                  <div class="banner-accent-line"></div>
+                </div>
+              </div>
+
+              <!-- Slide 3: Unique Escapes -->
+              <div class="carousel-card horizontal-banner-card">
+                <div class="banner-card-left">
+                  <img
+                    src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80"
+                    alt="Unique Escapes" class="banner-card-img" loading="lazy">
+                  <div class="carousel-card-icon-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                      </polygon>
+                    </svg>
+                  </div>
+                </div>
+                <div class="banner-card-right">
+                  <span class="carousel-card-tag">Memorable Journeys</span>
+                  <h2 class="banner-card-title">3. Unique Escapes</h2>
+                  <p class="banner-card-desc">Discover distinctive places that make every getaway memorable.</p>
+                  <div class="banner-accent-line"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Carousel Dots Navigation -->
+          <div class="carousel-dots" id="carousel-dots">
+            <button class="carousel-dot active" data-index="0" aria-label="Go to slide 1"></button>
+            <button class="carousel-dot" data-index="1" aria-label="Go to slide 2"></button>
+            <button class="carousel-dot" data-index="2" aria-label="Go to slide 3"></button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Category Filter Section
+         ========================================================================= -->
+    <section class="categories-section" id="categories">
+      <div class="container">
+
+        <div class="section-header center">
+          <span class="sub-heading">Explore By Sanctuary Type</span>
+          <h2 class="section-title">Architectural Categories</h2>
+        </div>
+
+        <!-- Filter Pill Tabs -->
+        <div class="category-tabs" id="category-tabs">
+          <button class="category-tab active" data-category="all">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg></span>
+            <span class="tab-label">All Stays</span>
+          </button>
+
+          <button class="category-tab" data-category="cabins">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
+              </svg></span>
+            <span class="tab-label">Mountain Cabins</span>
+          </button>
+
+          <button class="category-tab" data-category="villas">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                <path d="M6 12H4a2 2 0 0 0-2 2v8Z" />
+                <path d="M18 9h2a2 2 0 0 1 2 2v11Z" />
+                <path d="M10 6h4" />
+                <path d="M10 10h4" />
+                <path d="M10 14h4" />
+                <path d="M10 18h4" />
+              </svg></span>
+            <span class="tab-label">Luxury Villas</span>
+          </button>
+
+          <button class="category-tab" data-category="treehouses">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z" />
+                <path d="M7 16v6" />
+                <path d="M13 19v3" />
+                <path d="M12 19h8.3a3 3 0 0 0 .7-5.9V13a3 3 0 0 0-6 0v.2A3 3 0 0 0 12 19Z" />
+              </svg></span>
+            <span class="tab-label">Canopy Treehouses</span>
+          </button>
+
+          <button class="category-tab" data-category="beach">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+              </svg></span>
+            <span class="tab-label">Beach Pavilions</span>
+          </button>
+
+          <button class="category-tab" data-category="glamping">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3.5 21 12 3l8.5 18Z" />
+                <path d="M12 3v18" />
+                <path d="M7 21h10" />
+              </svg></span>
+            <span class="tab-label">Desert Glamping</span>
+          </button>
+
+          <button class="category-tab" data-category="resorts">
+            <span class="tab-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h11Z" />
+                <path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-11Z" />
+                <path d="M5.89 12.5a6 6 0 0 1 3.11-4.5" />
+                <path d="M11 12v9" />
+                <path d="M11 15.5c-2 1-3.5 3-4 5.5" />
+                <path d="M11 17.5c2 1 3.5 3 4 5.5" />
+              </svg></span>
+            <span class="tab-label">Luxury Resorts</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Featured Stays Grid Showcase
+         ========================================================================= -->
+    <section class="featured-stays-section" id="featured-stays">
+      <div class="container">
+
+        <!-- Filter Summary Bar (Active search state notification) -->
+        <div class="filter-summary-bar hidden" id="filter-summary-bar">
+          <span class="summary-text" id="filter-summary-text">Showing 10 stays</span>
+          <button class="reset-filter-btn" id="reset-filter-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            Clear Filters
+          </button>
+        </div>
+
+        <!-- Property Grid Container -->
+        <div class="stays-grid" id="stays-grid">
+          <!-- Dynamically populated via app.js -->
+        </div>
+
+        <!-- Empty state fallback -->
+        <div class="empty-state hidden" id="empty-state">
+          <div class="empty-icon">🏔️</div>
+          <h3>No stays match your criteria</h3>
+          <p>Try adjusting your search location, category, or guest count to discover available stays.</p>
+          <button class="btn btn-secondary" id="empty-reset-btn">Reset Search</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         MakeMyTrip-Style 2-Column Travel Info & Guide Section
+         ========================================================================= -->
+    <section class="travel-info-section" id="curation-standard">
+      <div class="container">
+
+        <div class="travel-info-grid">
+
+          <!-- Top Row Left Column -->
+          <div class="travel-info-col">
+            <h3 class="info-block-title">Why Book Your Stay with Stayora?</h3>
+            <p class="info-block-text">
+              Stayora is a curated stay discovery platform designed for travellers looking for more than a standard
+              place to sleep. From peaceful cabins and charming villas to unique treehouses, beach escapes and beautiful
+              retreats, Stayora brings distinctive stays together in one simple place. Whether you are planning a quiet
+              weekend, a romantic escape, a family getaway or an adventure with friends, our collection helps you
+              discover places that match the way you want to travel. Explore different stay types, discover inspiring
+              destinations and find a place worth remembering.
+            </p>
+          </div>
+
+          <!-- Top Row Right Column -->
+          <div class="travel-info-col">
+            <h3 class="info-block-title">What does Stayora offer?</h3>
+            <p class="info-block-text">
+              Stayora makes discovering your next stay simple and enjoyable. Explore thoughtfully selected cabins,
+              villas, treehouses, beach stays, glamping spaces and retreats across a variety of destinations. Each stay
+              is presented with the essential details you need to make an informed choice, including location,
+              accommodation type, availability and pricing. Whether you want to wake up surrounded by mountains, relax
+              beside the sea or escape into nature, Stayora helps you explore different kinds of stays based on your
+              travel style. Browse the collection, compare your options and discover a stay that feels right for your
+              next getaway.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="travel-info-divider"></div>
+
+        <div class="travel-info-grid">
+
+          <!-- Bottom Row Left Column -->
+          <div class="travel-info-col">
+            <h3 class="info-block-title">How to find a stay with Stayora?</h3>
+            <p class="info-block-text">
+              The Stayora website makes it easy to discover and explore your ideal stay. Simply search for a
+              destination, choose your travel dates and select the number of guests. You can then explore available
+              stays and browse categories such as cabins, villas, treehouses, beach stays, glamping and retreats. Use
+              the available information to compare different properties and find an option that matches your
+              preferences. From a peaceful weekend escape to a longer holiday surrounded by nature, Stayora brings
+              different possibilities together so you can spend less time searching and more time looking forward to
+              your trip.
+            </p>
+          </div>
+
+          <!-- Bottom Row Right Column -->
+          <div class="travel-info-col">
+            <h3 class="info-block-title">The Ultimate Guide to Finding Your Perfect Stay</h3>
+            <p class="info-block-text">
+              Every journey is different, and the right place to stay can make it even more memorable. Whether you are
+              looking for mountain views, peaceful forests, beautiful beaches or a unique retreat, Stayora helps you
+              discover stays that match your idea of a perfect getaway. Explore cabins surrounded by nature, villas
+              designed for relaxing escapes, treehouses for something different, beach stays for a slower pace or
+              glamping spaces for an outdoor experience with added comfort. Discover destinations across India and find
+              accommodation that suits your travel style, whether you are travelling solo, with a partner, with family
+              or with friends. With Stayora, your next memorable stay is only a few discoveries away.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="travel-info-divider"></div>
+
+        <div class="travel-info-grid">
+
+          <!-- FAQ Row 3 Left Column -->
+          <div class="travel-info-col">
+            <h3 class="info-block-title">What types of stays can I find on Stayora?</h3>
+            <p class="info-block-text">
+              Stayora features a variety of unique accommodation options, including cabins, villas, treehouses, beach
+              stays, glamping spaces and peaceful retreats. You can explore different stay types and choose an option
+              that matches your destination, travel style and preferences.
+            </p>
+          </div>
+
+          <!-- FAQ Row 3 Right Column -->
+          <div class="travel-info-col">
+            <h3 class="info-block-title">Can I cancel or change my stay after booking?</h3>
+            <p class="info-block-text">
+              Cancellation and change options depend on the individual property and its booking policy. Before
+              confirming your reservation, review the cancellation terms and stay details provided for the property so
+              you know what options are available if your plans change.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       Authentication Modal (Log In & Sign Up Demo)
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="auth-modal-backdrop">
+    <div class="auth-modal" id="auth-modal">
+      <button class="modal-close-btn" id="auth-modal-close">&times;</button>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-login-btn">Log In</button>
+        <button class="auth-tab" id="tab-signup-btn">Sign Up</button>
+      </div>
+
+      <!-- Log In Form -->
+      <form class="auth-form" id="login-form">
+        <h3>Welcome Back to Stayora</h3>
+        <p class="auth-subtitle">Access your saved sanctuaries and reservation history.</p>
+
+        <div class="input-group">
+          <label for="login-email">Email Address</label>
+          <input type="email" id="login-email" placeholder="alex@example.com" required value="alex.guest@stayora.com">
+        </div>
+
+        <div class="input-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" placeholder="••••••••" required value="stayora123">
+        </div>
+
+        <button type="submit" class="btn btn-primary auth-submit-btn">Log In</button>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form class="auth-form hidden" id="signup-form">
+        <h3>Create Your Stayora Account</h3>
+        <p class="auth-subtitle">Join our community of unique stay explorers.</p>
+
+        <div class="input-group">
+          <label for="signup-name">Full Name</label>
+          <input type="text" id="signup-name" placeholder="Alex Morgan" required value="Alex Morgan">
+        </div>
+
+        <div class="input-group">
+          <label for="signup-email">Email Address</label>
+          <input type="email" id="signup-email" placeholder="alex@example.com" required value="alex.morgan@stayora.com">
+        </div>
+
+        <div class="input-group">
+          <label for="signup-password">Password</label>
+          <input type="password" id="signup-password" placeholder="Create a strong password" required
+            value="stayora2026!">
+        </div>
+
+        <button type="submit" class="btn btn-primary auth-submit-btn">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Property Inspector Detail Modal (Interactive Demo Drawer)
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="modal-backdrop">
+    <div class="stay-modal" id="stay-modal" role="dialog" aria-modal="true">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Inspector Modal">&times;</button>
+
+      <div class="modal-body-layout" id="modal-content">
+        <!-- Dynamically rendered via app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Easter Egg VIP Pass Modal (Bonus Round)
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="vip-modal-backdrop">
+    <div class="vip-modal" id="vip-modal">
+      <button class="modal-close-btn" id="vip-close-btn">&times;</button>
+      <div class="vip-header">
+        <span class="vip-badge">🗝️ EASTER EGG UNLOCKED</span>
+        <h2>Welcome to Stayora VIP Sanctuary Circle</h2>
+      </div>
+      <div class="vip-body">
+        <p>You triggered the secret access code! Enjoy priority early access to unlisted architectural sanctuaries
+          worldwide.</p>
+        <div class="vip-code-box">
+          <span>PROMO CODE:</span>
+          <strong>STAYORA-VIP-2026</strong>
+        </div>
+      </div>
+      <div class="vip-footer">
+        <button class="btn btn-primary" id="vip-claim-btn">Close & Continue Exploring</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Footer Section
+       ========================================================================= -->
+  <!-- =========================================================================
+       Footer Section (Airbnb-Style 4-Column Footer Layout)
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container">
+
+      <!-- Top 4-Column Links Section -->
+      <div class="footer-columns-grid">
+
+        <!-- Column 1: Explore -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-col-list">
+            <li><a href="#featured-stays" class="footer-category-link" data-category="all">Stays</a></li>
+            <li><a href="#featured-stays" class="footer-category-link" data-category="cabins">Cabins</a></li>
+            <li><a href="#featured-stays" class="footer-category-link" data-category="villas">Villas</a></li>
+            <li><a href="#featured-stays" class="footer-category-link" data-category="treehouses">Treehouses</a></li>
+            <li><a href="#featured-stays" class="footer-category-link" data-category="beach">Beach Stays</a></li>
+            <li><a href="#featured-stays" class="footer-category-link" data-category="glamping">Glamping</a></li>
+            <li><a href="#featured-stays" class="footer-category-link" data-category="resorts">Retreats</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Discover -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Discover</h4>
+          <ul class="footer-col-list">
+            <li><a href="#hero">Popular Destinations</a></li>
+            <li><a href="#featured-stays">Weekend Escapes</a></li>
+            <li><a href="#categories">Unique Stays</a></li>
+            <li><a href="#hero-carousel">Travel Inspiration</a></li>
+            <li><a href="#curation-standard">Stayora Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Stayora -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Stayora</h4>
+          <ul class="footer-col-list">
+            <li><a href="#curation-standard">About Us</a></li>
+            <li><a href="#careers" id="footer-link-careers">Careers</a></li>
+            <li><a href="#contact" id="footer-link-contact">Contact Us</a></li>
+            <li><a href="#help" id="footer-link-help">Help Centre</a></li>
+            <li><a href="#cancellation" id="footer-link-cancellation">Cancellation Policy</a></li>
+            <li><a href="#terms" id="footer-link-terms">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: For Hosts -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">For Hosts</h4>
+          <ul class="footer-col-list">
+            <li><a href="#list-stay" id="footer-link-list-stay">List Your Stay</a></li>
+            <li><a href="#hosting-guide" id="footer-link-hosting-guide">Hosting Guide</a></li>
+            <li><a href="#host-resources" id="footer-link-host-resources">Host Resources</a></li>
+            <li><a href="#become-host" id="footer-link-become-host">Become a Host</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar Section -->
+      <div class="footer-bottom-row">
+
+        <!-- Bottom Left: Copyright & Legal -->
+        <div class="footer-bottom-left">
+          <span>&copy; 2026 Stayora, Inc.</span>
+          <span class="footer-dot">·</span>
+          <a href="#privacy" id="footer-privacy-btn">Privacy</a>
+          <span class="footer-dot">·</span>
+          <a href="#terms" id="footer-terms-btn">Terms</a>
+          <span class="footer-dot">·</span>
+          <a href="#company" id="footer-company-btn">Company details</a>
+        </div>
+
+        <!-- Bottom Right: Language, Currency & Social Icons -->
+        <div class="footer-bottom-right">
+
+          <button class="footer-meta-option" id="footer-lang-btn" title="Choose Language">
+            <svg class="meta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+              </path>
+            </svg>
+            <span class="meta-link" id="current-lang-text">English (IN)</span>
+          </button>
+
+          <button class="footer-meta-option" id="footer-currency-btn" title="Choose Currency">
+            <span class="meta-currency" id="current-currency-symbol">₹</span>
+            <span class="meta-link" id="current-currency-code">INR</span>
+          </button>
+
+          <div class="footer-social-icons">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+              class="social-icon-link" title="Open Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <!-- Twitter/X -->
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"
+              class="social-icon-link" title="Open X (Twitter)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+              class="social-icon-link" title="Open Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <!-- YouTube -->
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+              class="social-icon-link" title="Open YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       Language Selector Interactive Modal
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="lang-modal-backdrop">
+    <div class="picker-modal" id="lang-modal">
+      <button class="modal-close-btn" id="lang-modal-close">&times;</button>
+      <h3 class="picker-title"> Select Language</h3>
+      <div class="picker-grid">
+        <div class="picker-card selected" data-lang="English (IN)">
+          <span class="picker-card-label">English (IN)</span>
+          <span class="picker-card-sub">India</span>
+        </div>
+        <div class="picker-card" data-lang="English (US)">
+          <span class="picker-card-label">English (US)</span>
+          <span class="picker-card-sub">United States</span>
+        </div>
+        <div class="picker-card" data-lang="Hindi (हिंदी)">
+          <span class="picker-card-label">Hindi (हिंदी)</span>
+          <span class="picker-card-sub">भारत</span>
+        </div>
+        <div class="picker-card" data-lang="French (Français)">
+          <span class="picker-card-label">Français</span>
+          <span class="picker-card-sub">France</span>
+        </div>
+        <div class="picker-card" data-lang="German (Deutsch)">
+          <span class="picker-card-label">Deutsch</span>
+          <span class="picker-card-sub">Deutschland</span>
+        </div>
+        <div class="picker-card" data-lang="Spanish (Español)">
+          <span class="picker-card-label">Español</span>
+          <span class="picker-card-sub">España</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Currency Selector Interactive Modal
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="currency-modal-backdrop">
+    <div class="picker-modal" id="currency-modal">
+      <button class="modal-close-btn" id="currency-modal-close">&times;</button>
+      <h3 class="picker-title"> Select Currency</h3>
+      <div class="picker-grid">
+        <div class="picker-card selected" data-symbol="₹" data-code="INR">
+          <span class="picker-card-label">Indian Rupee</span>
+          <span class="picker-card-sub">₹ · INR</span>
+        </div>
+        <div class="picker-card" data-symbol="$" data-code="USD">
+          <span class="picker-card-label">US Dollar</span>
+          <span class="picker-card-sub">$ · USD</span>
+        </div>
+        <div class="picker-card" data-symbol="€" data-code="EUR">
+          <span class="picker-card-label">Euro</span>
+          <span class="picker-card-sub">€ · EUR</span>
+        </div>
+        <div class="picker-card" data-symbol="£" data-code="GBP">
+          <span class="picker-card-label">British Pound</span>
+          <span class="picker-card-sub">£ · GBP</span>
+        </div>
+        <div class="picker-card" data-symbol="A$" data-code="AUD">
+          <span class="picker-card-label">Australian Dollar</span>
+          <span class="picker-card-sub">A$ · AUD</span>
+        </div>
+        <div class="picker-card" data-symbol="AED" data-code="AED">
+          <span class="picker-card-label">Dirham</span>
+          <span class="picker-card-sub">AED</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Wishlist Drawer Side Modal
+       ========================================================================= -->
+  <div class="modal-backdrop hidden" id="wishlist-drawer-backdrop" aria-hidden="true">
+    <div class="wishlist-drawer" id="wishlist-drawer">
+      <div class="drawer-header" style="border-bottom: 1px solid var(--border-color); padding-bottom: 16px;">
+        <div class="wishlist-drawer-title-wrap" style="display: flex; align-items: center; gap: 10px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"
+            style="color: var(--accent-primary);">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <h3 style="font-size: 1.2rem; font-weight: 800;">Saved Sanctuaries (<span id="wishlist-drawer-count">0</span>)
+          </h3>
+        </div>
+        <button class="drawer-close-btn" id="wishlist-drawer-close" aria-label="Close Wishlist">&times;</button>
+      </div>
+
+      <div class="wishlist-drawer-body" id="wishlist-drawer-body"
+        style="padding-top: 16px; overflow-y: auto; max-height: calc(100vh - 120px);">
+        <!-- Wishlist items rendered dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="app.js"></script>
+</body>
+
+</html>
